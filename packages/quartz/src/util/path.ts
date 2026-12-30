@@ -61,7 +61,8 @@ function sluggify(s: string): string {
         .replace(/&/g, "-and-")
         .replace(/%/g, "-percent")
         .replace(/\?/g, "")
-        .replace(/#/g, ""),
+        .replace(/#/g, "")
+        .replace(/-{2,}/g, "-"),
     )
     .join("/") // always use / as sep
     .replace(/\/$/, "");

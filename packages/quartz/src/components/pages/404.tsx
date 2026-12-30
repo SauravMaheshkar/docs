@@ -28,7 +28,7 @@ const NotFound: QuartzComponent = ({ cfg, allFiles }: QuartzComponentProps) => {
           <li>Use the search bar above to find what you're looking for</li>
           <li>
             Browse the <a href={`${baseDir}tags`}>tags</a> or{" "}
-            <a href={`${baseDir}01---areas/`}>areas</a>
+            <a href={`${baseDir}01-areas/`}>areas</a>
           </li>
           <li>
             If this link is from another note, it might be a <strong>dead link</strong> pointing to

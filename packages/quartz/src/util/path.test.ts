@@ -120,6 +120,7 @@ describe("transforms", () => {
         ["test/special chars?.md", "test/special-chars"],
         ["test/special chars #3.md", "test/special-chars-3"],
         ["cool/what about r&d?.md", "cool/what-about-r-and-d"],
+        ["02 - misc/this & that.md", "02-misc/this-and-that"],
       ],
       path.slugifyFilePath,
       path.isFilePath,

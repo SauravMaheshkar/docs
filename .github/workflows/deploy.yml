@@ -4,11 +4,7 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # Run daily at midnight UTC
-    - cron: "0 0 * * *"
   workflow_dispatch:
-    # Allow manual trigger from GitHub Actions UI
 
 permissions:
   contents: read
@@ -25,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 0 # Fetch all history for git info
+          fetch-depth: 0
 
       - uses: oven-sh/setup-bun@v2
         with:

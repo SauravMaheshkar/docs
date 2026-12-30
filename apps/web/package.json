@@ -1,0 +1,26 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "quartz dev --directory vault",
+    "build": "quartz build --directory vault",
+    "docs": "quartz dev --directory ../../packages/quartz/docs",
+    "lint": "oxlint --deny-warnings",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test tests",
+    "sync": "bun scripts/sync-vault.ts",
+    "check-links": "bun scripts/check-dead-links.ts"
+  },
+  "dependencies": {
+    "@repo/quartz": "*",
+    "globby": "^16.1.0",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@repo/config": "*",
+    "@types/bun": "^1.1.0",
+    "typescript": "^6.0.2"
+  }
+}

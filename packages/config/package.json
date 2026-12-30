@@ -1,0 +1,13 @@
+{
+  "name": "@repo/config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "base.json",
+    "preact.json"
+  ],
+  "peerDependencies": {
+    "preact": "^10.28.2"
+  }
+}

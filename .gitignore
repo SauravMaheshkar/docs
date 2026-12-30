@@ -1,11 +1,23 @@
+# deps
+node_modules/
+
+# builds
+apps/web/public/
+.turbo/
+*.tsbuildinfo
+
+# content, cloned by `bun run sync`
+apps/web/vault/
+
+# env
+.env
+.env.*
+!.env.example
+
+# misc
 .DS_Store
-node_modules
-public
-prof
-tsconfig.tsbuildinfo
 .obsidian
-.quartz-cache
 private/
-.replit
-replit.nix
-vault/
+
+# vercel
+.vercel

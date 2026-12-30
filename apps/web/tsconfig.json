@@ -1,0 +1,10 @@
+{
+  "extends": "@repo/config/preact.json",
+  // Repeated because Bun compiles the engine's JSX with the tsconfig of the folder
+  // it starts in, and does not follow "extends" into a package.
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact"
+  },
+  "include": ["*.ts", "scripts/**/*.ts", "tests/**/*.ts", "../../packages/quartz/types/*.d.ts"]
+}

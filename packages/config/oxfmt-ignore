@@ -1,0 +1,19 @@
+# oxfmt ignore rules. Loaded via `--ignore-path` from the repo root.
+#
+# Patterns MUST be unanchored globs (`**/...`). A path-anchored pattern like
+# `apps/web/vault/**` is resolved relative to THIS file's directory, the same as
+# .gitignore semantics, so it would silently match nothing from here.
+# The config file's own `ignorePatterns` cannot be used at all: it rejects `..`
+# and resolves within packages/config/.
+
+bun.lock
+
+# Cloned from the vault repo, and the site generated from it.
+**/vault/**
+**/public/**
+
+# Quartz's own documentation, kept as upstream wrote it.
+**/packages/quartz/docs/**
+
+# Generated data.
+**/emojimap.json

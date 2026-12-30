@@ -25,4 +25,4 @@ bun run fmt          # oxfmt (fmt:check in CI)
 
 ## Deploys
 
-Vercel builds every push with `bun run deploy`, which clones the vault and builds the site. Settings are in `apps/web/vercel.json`; the project's root directory is `apps/web`, and it needs a `VAULT_TOKEN` that can read the private vault repo. A push to the vault repo should call the project's deploy hook.
+Vercel builds every push with `bun run deploy`, which clones the vault and builds the site. Settings are in `apps/web/vercel.json`; the project's root directory is `apps/web`, and it needs a `VAULT_TOKEN` that can read the private vault repo. A push to the vault repo calls the project's deploy hook.

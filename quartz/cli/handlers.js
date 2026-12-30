@@ -229,8 +229,13 @@ See the [documentation](https://quartz.jzhao.xyz) for how to get started.
 }
 
 /**
+ * @typedef {import("../util/ctx").Argv} Argv
+ * @typedef {Pick<Argv, "directory" | "output"> & Partial<Argv> & { baseDir?: string, bundleInfo?: boolean }} BuildArgs
+ */
+
+/**
  * Handles `npx quartz build`
- * @param {*} argv arguments for `build`
+ * @param {BuildArgs} argv arguments for `build`
  */
 export async function handleBuild(argv) {
   if (argv.serve) {

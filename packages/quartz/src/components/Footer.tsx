@@ -2,9 +2,11 @@ import type { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps 
 import style from "./styles/footer.scss";
 // @ts-expect-error
 import aiSummaryScript from "./scripts/aisummary.inline";
-import { version } from "../../package.json";
 import { i18n } from "../i18n";
 import { pathToRoot } from "../util/path";
+
+const FORK_URL = "https://github.com/SauravMaheshkar/docs/tree/main/packages/quartz";
+const UPSTREAM_URL = "https://github.com/jackyzha0/quartz";
 
 interface Options {
   links: Record<string, string>;
@@ -60,8 +62,8 @@ export default ((opts?: Options) => {
         </div>
         <hr class="footer-divider" />
         <p>
-          {i18n(cfg.locale).components.footer.createdWith}{" "}
-          <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
+          {i18n(cfg.locale).components.footer.createdWith} a <a href={FORK_URL}>fork</a> of{" "}
+          <a href={UPSTREAM_URL}>Quartz</a> © {year}
         </p>
         <ul>
           {Object.entries(links).map(([text, link]) => (
